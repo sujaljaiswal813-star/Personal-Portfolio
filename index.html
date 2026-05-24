@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sujal Jaiswal is a Frontend Developer building modern, responsive, premium web experiences."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Sujal Jaiswal | Frontend Developer </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-loader" id="pageLoader" aria-hidden="true">
+      <div class="loader-ring"></div>
+      <p>Loading portfolio</p>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <div class="background-shell" aria-hidden="true">
+      <div class="bg-grid"></div>
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+      <div class="glow glow-three"></div>
+      <div class="particle-layer" id="particleLayer"></div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container nav-wrapper">
+        <a href="#top" class="brand">
+          <span class="brand-mark">SJ</span>
+          <span>
+            <strong>Sujal Jaiswal</strong>
+            <small>Frontend Developer</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Frontend Developer</p>
+            <h1>Hi, I’m <span>Sujal Jaiswal</span></h1>
+            <p class="hero-subtitle">
+              I build premium, responsive web experiences that blend beautiful design,
+              modern interactions, and performance-first engineering.
+            </p>
+
+            <div class="typing-wrap">
+              <span class="typed-label">Currently crafting</span>
+              <span class="typed-text" id="typedText"></span>
+              <span class="typed-cursor">|</span>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary ripple">View Projects</a>
+              <a href="resume/Sujal-Jaiswal-Resume.pdf" class="btn btn-secondary ripple" download>
+                Download Resume
+              </a>
+            </div>
+
+            <div class="social-row">
+              <a href="https://github.com/sujaljaiswal813-star" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/search/results/all/?keywords=Sujal%20Jaiswal" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="mailto:sujaljaiswal813@gmail.com">Email</a>
+            </div>
+
+            <div class="hero-metrics">
+              <div>
+                <strong>8+</strong>
+                <span>Design-led builds</span>
+              </div>
+              <div>
+                <strong>100%</strong>
+                <span>Responsive experiences</span>
+              </div>
+              <div>
+                <strong>3</strong>
+                <span>Featured products</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="visual-card main-card">
+              <div class="visual-badge">Available for freelance & full-time</div>
+              <img src="assets/profile-illustration.svg" alt="Sujal Jaiswal developer illustration" />
+              <div class="floating-chip chip-top">Modern UI</div>
+              <div class="floating-chip chip-bottom">UX-focused</div>
+            </div>
+
+            <div class="visual-card mini-card">
+              <p>Focus areas</p>
+              <ul>
+                <li>Premium interfaces</li>
+                <li>Responsive product design</li>
+                <li>Fast, polished frontend delivery</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container section-grid reveal">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2>Design-forward frontend with a deep eye for detail.</h2>
+            <p>
+              I’m a Frontend Developer with a strong foundation in modern HTML, CSS,
+              JavaScript, and design systems. I enjoy crafting thoughtful interfaces that
+              feel premium, intuitive, and fast across all screen sizes.
+            </p>
+            <p>
+              My work blends clean visual storytelling, responsive layouts, and a strong
+              product mindset. Whether it’s a food ordering experience, a nutrition platform,
+              or a personal portfolio, I focus on creating immersive digital experiences that
+              users remember.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <article>
+              <strong>Frontend Development</strong>
+              <p>Builds performant UIs with smooth interactions and scalable structure.</p>
+            </article>
+            <article>
+              <strong>Interface Design</strong>
+              <p>Shapes intuitive experiences using visual hierarchy, motion, and clarity.</p>
+            </article>
+            <article>
+              <strong>Responsive Craft</strong>
+              <p>Designs polished experiences for mobile, tablet, and desktop devices.</p>
+            </article>
+            <article>
+              <strong>Collaboration</strong>
+              <p>Works comfortably with design and development workflows using Git and GitHub.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Skills</p>
+              <h2>Core strengths built for modern product teams.</h2>
+            </div>
+            <p>
+              Every skill is refined with a focus on clarity, responsiveness, and polished visual experiences.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>HTML</span>
+              </div>
+              <div class="skill-bar"><span style="width: 95%"></span></div>
+              <p>Semantic structures and accessible content foundations.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>CSS</span>
+              </div>
+              <div class="skill-bar"><span style="width: 92%"></span></div>
+              <p>Responsive layouts, animations, and premium visual systems.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-bar"><span style="width: 88%"></span></div>
+              <p>Interactive components, validations, and UX polish.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>Tailwind CSS</span>
+              </div>
+              <div class="skill-bar"><span style="width: 90%"></span></div>
+              <p>Utility-first design thinking and rapid interface creation.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>Figma</span>
+              </div>
+              <div class="skill-bar"><span style="width: 86%"></span></div>
+              <p>Wireframing, prototyping, and hands-on UI collaboration.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>Design Systems</span>
+              </div>
+              <div class="skill-bar"><span style="width: 92%"></span></div>
+              <p>Visual storytelling, user research, and conversion-focused flows.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>Responsive Web Design</span>
+              </div>
+              <div class="skill-bar"><span style="width: 94%"></span></div>
+              <p>Fluid layouts that adapt smoothly across devices.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__top">
+                <span>Git & GitHub</span>
+              </div>
+              <div class="skill-bar"><span style="width: 90%"></span></div>
+              <p>Version control, collaboration, and clean project workflows.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Projects</p>
+              <h2>Selected work with a premium product feel.</h2>
+            </div>
+            <p>
+              Each project is designed to balance strong visuals, purposeful interactions,
+              and a user-first experience.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="assets/project-proteincart.svg" alt="ProteinCart project preview" />
+              </div>
+              <div class="project-copy">
+                <div class="project-tags">
+                  <span>UI Design</span>
+                  <span>Responsive</span>
+                </div>
+                <h3>ProteinCart</h3>
+                <p>A modern protein food ordering website built to feel premium, fast, and intuitive.</p>
+                <div class="project-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/sujaljaiswal813-star" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
+                  <a href="#contact" class="btn btn-primary">Live Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="assets/project-nutrilens.svg" alt="NutriLens project preview" />
+              </div>
+              <div class="project-copy">
+                <div class="project-tags">
+                  <span>AI-Assisted</span>
+                  <span>Interactive</span>
+                </div>
+                <h3>NutriLens</h3>
+                <p>A smart food recognition and nutrition insights platform with clear, data-rich UI.</p>
+                <div class="project-stack">
+                  <span>JavaScript</span>
+                  <span>CSS</span>
+                  <span>Interface Design</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/sujaljaiswal813-star" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
+                  <a href="#contact" class="btn btn-primary">Live Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="assets/project-portfolio.svg" alt="Personal portfolio website preview" />
+              </div>
+              <div class="project-copy">
+                <div class="project-tags">
+                  <span>Portfolio</span>
+                  <span>Animation</span>
+                </div>
+                <h3>Personal Portfolio Website</h3>
+                <p>A premium, responsive developer portfolio with futuristic interactions and polished sections.</p>
+                <div class="project-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/sujaljaiswal813-star" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
+                  <a href="#top" class="btn btn-primary">Live Demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Education</p>
+              <h2>Academic background and professional foundation.</h2>
+            </div>
+          </div>
+
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div>
+                <p class="timeline-label">2023---present</p>
+                <h3>B.Tech in Computer Science Engineering</h3>
+                <p>
+                  Built a strong technical base in software development, problem-solving,
+                  and product thinking while developing a passion for frontend and design.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-layout reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something bold and memorable.</h2>
+            <p>
+              Whether you need a polished portfolio, a product landing page, or a design-led frontend build,
+              I’d love to collaborate.
+            </p>
+
+            <div class="contact-meta">
+              <a href="mailto:sujaljaiswal813@gmail.com">sujaljaiswal813@gmail.com</a>
+              <a href="https://github.com/sujaljaiswal813-star" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/search/results/all/?keywords=Sujal%20Jaiswal" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <label>
+              Name
+              <input type="text" id="name" name="name" placeholder="Your name" />
+            </label>
+            <label>
+              Email
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Message
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary ripple">Send Message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Sujal Jaiswal. Crafted with care and modern frontend polish.</p>
+        <div class="footer-links">
+          <a href="https://github.com/sujaljaiswal813-star" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Sujal%20Jaiswal" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="#top" id="toTop">Back to top</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
